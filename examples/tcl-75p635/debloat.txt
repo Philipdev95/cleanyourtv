@@ -43,7 +43,7 @@ com.tcl.tv.tclhome_passive
 com.tcl.gallery
 
 # TCL background services
-com.tcl.suspension                   # private-listening feature; not used
+com.tcl.suspension                   # private-listening feature; Source button (G07) will be disabled, but automatic switching to latest input will still work
 com.tcl.t_solo                       # private-listening companion
 com.tcl.keyhelp
 com.tcl.ui_mediaCenter
